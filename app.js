@@ -42,7 +42,7 @@ $("#new").addEventListener("click",()=>{if(mode==="viewer")return;$("#addForm").
 initialPlan();
 function importPublishedProgress(){
   if(shared)return;
-  const marker="product-rnd-roadmap-1405-10-06-v2";
+  const marker="product-rnd-roadmap-1405-10-07-v3";
   try{
     if(localStorage.getItem(marker))return;
     const target=workspace.projects.find(p=>p.id==="poster-maker");
